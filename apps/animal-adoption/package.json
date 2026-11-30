@@ -22,7 +22,7 @@
     "@documenso/tailwind-config": "*",
     "@documenso/trpc": "*",
     "@documenso/ui": "*",
-    "@hono/node-server": "^1.13.7",
+    "@hono/node-server": "^2.1.6",
     "@hono/trpc-server": "^0.3.4",
     "@hookform/resolvers": "^3.1.0",
     "@lingui/core": "^5.2.0",
@@ -31,7 +31,7 @@
     "@lingui/react": "^5.2.0",
     "@react-router/node": "^7.6.0",
     "@react-router/serve": "^7.6.0",
-    "hono": "4.7.0",
+    "hono": "4.13.23",
     "hono-react-router-adapter": "^0.6.2",
     "isbot": "^5",
     "lucide-react": "^0.279.0",
@@ -41,7 +41,7 @@
     "react-hook-form": "^7.43.9",
     "react-router": "^7.6.0",
     "tailwindcss": "^3.4.15",
-    "zod": "3.24.1"
+    "zod": "4.6.6"
   },
   "devDependencies": {
     "@react-router/dev": "^7.6.0",

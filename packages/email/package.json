@@ -18,7 +18,7 @@
   },
   "dependencies": {
     "@documenso/tailwind-config": "*",
-    "@documenso/nodemailer-resend": "2.0.0",
+    "@documenso/nodemailer-resend": "6.0.1",
     "@react-email/body": "0.0.4",
     "@react-email/button": "0.0.11",
     "@react-email/column": "0.0.8",
@@ -36,13 +36,13 @@
     "@react-email/section": "0.0.10",
     "@react-email/tailwind": "0.0.9",
     "@react-email/text": "0.0.6",
-    "nodemailer": "^6.10.1",
+    "nodemailer": "^10.6.1",
     "react-email": "1.9.5",
     "resend": "2.0.0"
   },
   "devDependencies": {
     "@documenso/tsconfig": "*",
     "@types/nodemailer": "^6.4.14",
-    "tsup": "^7.1.0"
+    "tsup": "^9.0.0"
   }
 }
